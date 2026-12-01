@@ -126,7 +126,7 @@ a {
     margin-left: 15px;
 }
 
-.home-grid {
+.home-layout {
     display: grid;
     grid-template-columns: 1fr 1fr;
     align-items: center;
@@ -244,7 +244,7 @@ a {
 
 /* SHOP PAGE */
 
-.products-grid {
+.products-layout {
     display: grid;
     grid-template-columns: 1fr 1fr 1fr;
     gap: 30px;
@@ -333,7 +333,7 @@ a {
 
 /* ABOUT PAGE */
 
-.about-grid {
+.about-layout {
     display: grid;
     grid-template-columns: 1fr 1fr;
     align-items: center;
@@ -396,7 +396,7 @@ a {
 
 /* CONTACT PAGE */
 
-.contact-grid {
+.contact-layout {
     display: grid;
     grid-template-columns: 5fr 7fr;
     gap: 30px;
