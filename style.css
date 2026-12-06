@@ -1,4 +1,3 @@
-/* Local Onest Font */
 
 @font-face {
     font-family: 'Onest';
@@ -6,9 +5,6 @@
     font-weight: 100 900;
     font-style: normal;
 }
-
-
-/* GENERAL STYLING */
 
 .container {
     width: 90%;
@@ -31,18 +27,12 @@ a {
     text-decoration: none;
 }
 
-
-/* HOMEPAGE BACKGROUND */
-
 .homepage {
     background-color: #55C8D5;
     min-height: 100vh;
     position: relative;
     overflow: hidden;
 }
-
-
-/* NAVIGATION BAR */
 
 .pets-nav {
     width: 100%;
@@ -56,9 +46,6 @@ a {
     align-items: center;
     justify-content: space-between;
 }
-
-
-/* WEBSITE LOGO */
 
 .site-brand {
     display: flex;
@@ -86,9 +73,6 @@ a {
     color: #F15A24;
 }
 
-
-/* NAVIGATION LINKS */
-
 .nav-links {
     display: flex;
     align-items: center;
@@ -104,9 +88,6 @@ a {
 .nav-links a:hover {
     color: #F15A24;
 }
-
-
-/* CONTACT DETAILS */
 
 .nav-contact {
     display: flex;
@@ -132,8 +113,6 @@ a {
     align-items: center;
 }
 
-/* HOME SECTION */
-
 .home-section {
     min-height: 85vh;
     display: flex;
@@ -153,9 +132,6 @@ a {
     transform: translateX(-20px);
 }
 
-
-/* SMALL HEADING */
-
 .home-subtitle {
     font-size: 15px;
     font-weight: 400;
@@ -163,9 +139,6 @@ a {
     letter-spacing: 1px;
     margin-bottom: 15px;
 }
-
-
-/* MAIN HEADING */
 
 .home-content h1 {
     font-size: 58px;
@@ -175,9 +148,6 @@ a {
     max-width: 550px;
 }
 
-
-/* DESCRIPTION */
-
 .home-content p {
     font-size: 16px;
     line-height: 1.7;
@@ -185,9 +155,6 @@ a {
     max-width: 500px;
     margin-bottom: 25px;
 }
-
-
-/* EXPLORE BUTTON */
 
 .explore-btn {
     display: inline-flex;
@@ -207,9 +174,6 @@ a {
     color: white;
     transform: translateY(-3px);
 }
-
-
-/* DOG IMAGE SECTION */
 
 .home-image {
     position: relative;
@@ -240,9 +204,6 @@ a {
     position: relative;
     z-index: 1;
 }
-
-
-/* SHOP PAGE */
 
 .products-layout {
     display: grid;
@@ -330,9 +291,6 @@ a {
     color: white;
 }
 
-
-/* ABOUT PAGE */
-
 .about-layout {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -392,9 +350,6 @@ a {
     font-weight: 700;
     margin-bottom: 20px;
 }
-
-
-/* CONTACT PAGE */
 
 .contact-layout {
     display: grid;
@@ -522,9 +477,6 @@ a {
 .contact-form button:hover {
     background: #D94412;
 }
-
-
-/* PAWPETS FOOTER */
 
 .pawpets-footer {
     background-color: #263b35;
